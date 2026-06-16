@@ -1,0 +1,18 @@
+{
+  "models": [
+    "catboost",
+    "lightgbm",
+    "xgboost",
+    "random_forest",
+    "extra_trees"
+  ],
+  "ensemble_type": "stacked",
+  "threshold": 0.21000000000000002,
+  "oof_metrics": {
+    "recall": 1.0,
+    "precision": 0.05301204819277108,
+    "f2": 0.21868787276341947
+  },
+  "n_features": 120,
+  "seed": 42
+}
